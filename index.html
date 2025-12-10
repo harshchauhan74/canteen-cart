@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Canteen Menu & Cart - Chauhan Harsh</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="topbar new-header">
+  <div class="header-left">
+    <img src="https://img.icons8.com/color/48/restaurant.png" class="logo" />
+    <div>
+      <h1>Canteen Ordering</h1>
+      <p>Fast • Simple </p>
+    </div>
+  </div>
+
+  <div class="filters header-filters">
+    <select id="type-filter">
+      <option value="all">All Items</option>
+      <option value="veg">Veg Only</option>
+      <option value="nonveg">Non-Veg Only</option>
+    </select>
+
+    <div class="price-filter">
+      <label>Max Price</label>
+      <div class="price-display">₹<span id="max-price-value">300</span></div>
+      <input type="range" id="max-price" min="20" max="200" value="120" />
+    </div>
+  </div>
+</header>
+
+
+  <main class="layout">
+    <!-- Menu section -->
+    <section class="menu-section">
+      <div class="section-head">
+        <h2>Menu Items</h2>
+        <p class="section-subtitle">Tap on “Add to Cart” to build your order.</p>
+      </div>
+      <div id="menu-list" class="menu-grid">
+        <!-- Items rendered here -->
+      </div>
+      <p id="menu-empty" class="empty" hidden>No items found for selected filters.</p>
+    </section>
+
+    <!-- Cart section -->
+    <aside class="cart-section">
+      <h2>Your Cart</h2>
+      <div id="cart-items">
+        <!-- Cart items render here -->
+      </div>
+      <p id="cart-empty" class="empty">Your cart is empty. Start adding items!</p>
+
+      <div class="cart-summary" hidden>
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span>₹<span id="subtotal">0</span></span>
+        </div>
+        <div class="summary-row">
+          <span>Discount</span>
+          <span>-₹<span id="discount">0</span></span>
+        </div>
+        <div class="summary-row total-row">
+          <span>Total Payable</span>
+          <span>₹<span id="total">0</span></span>
+        </div>
+      </div>
+
+      <div class="promo-block">
+        <label for="promo-code">Promo Code</label>
+        <input type="text" id="promo-code" placeholder="STUDENT10 / FIRST50" />
+        <button id="apply-promo" class="btn full">Apply Promo</button>
+        <p id="promo-msg" class="hint"></p>
+      </div>
+
+      <div class="cart-actions">
+        <button id="btn-receipt" class="btn primary full" disabled>View Receipt</button>
+        <button id="btn-download-json" class="btn full" disabled>Download JSON</button>
+        <button id="btn-clear-cart" class="btn danger full" disabled>Clear Cart</button>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Receipt Modal -->
+  <div id="receipt-modal" class="modal" hidden>
+    <div class="modal-backdrop"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="receipt-close">&times;</button>
+      <h2>Order Receipt</h2>
+      <div id="receipt-body"></div>
+      <button id="receipt-ok" class="btn primary full">OK</button>
+    </div>
+  </div>
+
+<footer class="footer new-footer">
+  <div class="footer-content">
+    <p>© 2025 Canteen Menu & Cart System</p>
+    <p>Developed by <strong>Chauhan Harsh</strong></p>
+  </div>
+</footer>
+
+</body>
+</html>

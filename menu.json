@@ -1,0 +1,142 @@
+[
+  {
+    "id": "M001",
+    "name": "Veg Sandwich",
+    "type": "veg",
+    "price": 60,
+    "desc": "Fresh veggies, mayonnaise and cheese in toasted bread."
+  },
+  {
+    "id": "M002",
+    "name": "Paneer Roll",
+    "type": "veg",
+    "price": 90,
+    "desc": "Spicy paneer tikka wrapped in soft roti."
+  },
+  {
+    "id": "M003",
+    "name": "Masala Dosa",
+    "type": "veg",
+    "price": 80,
+    "desc": "Crispy dosa with potato masala and chutney."
+  },
+  {
+    "id": "M004",
+    "name": "Idli Sambar",
+    "type": "veg",
+    "price": 50,
+    "desc": "Soft idlis served with hot sambar."
+  },
+  {
+    "id": "M005",
+    "name": "Pav Bhaji",
+    "type": "veg",
+    "price": 70,
+    "desc": "Butter pav with spicy vegetable bhaji."
+  },
+  {
+    "id": "M006",
+    "name": "Chole Bhature",
+    "type": "veg",
+    "price": 85,
+    "desc": "Fried bhature with spicy chole curry."
+  },
+  {
+    "id": "M007",
+    "name": "Veg Fried Rice",
+    "type": "veg",
+    "price": 90,
+    "desc": "Stir-fried rice with mixed vegetables."
+  },
+  {
+    "id": "M008",
+    "name": "Cheese Maggi",
+    "type": "veg",
+    "price": 55,
+    "desc": "Maggi noodles topped with cheese."
+  },
+  {
+    "id": "M009",
+    "name": "Paneer Burger",
+    "type": "veg",
+    "price": 100,
+    "desc": "Crispy paneer patty with veggies in a burger bun."
+  },
+  {
+    "id": "M010",
+    "name": "Veg Momos",
+    "type": "veg",
+    "price": 80,
+    "desc": "Steamed dumplings filled with vegetables."
+  },
+  {
+    "id": "M011",
+    "name": "Chicken Frankie",
+    "type": "nonveg",
+    "price": 120,
+    "desc": "Chicken pieces with spicy sauce and onions."
+  },
+  {
+    "id": "M012",
+    "name": "Egg Fried Rice",
+    "type": "nonveg",
+    "price": 110,
+    "desc": "Fried rice with egg and veggies."
+  },
+  {
+    "id": "M013",
+    "name": "Chicken Burger",
+    "type": "nonveg",
+    "price": 130,
+    "desc": "Crispy chicken patty burger with sauces."
+  },
+  {
+    "id": "M014",
+    "name": "Chicken Biryani",
+    "type": "nonveg",
+    "price": 150,
+    "desc": "Flavoured rice with chicken and spices."
+  },
+  {
+    "id": "M015",
+    "name": "Omelette & Bread",
+    "type": "nonveg",
+    "price": 60,
+    "desc": "Masala omelette served with buttered bread."
+  },
+  {
+    "id": "M016",
+    "name": "Cold Coffee",
+    "type": "veg",
+    "price": 70,
+    "desc": "Chilled coffee topped with ice cream."
+  },
+  {
+    "id": "M017",
+    "name": "Masala Tea",
+    "type": "veg",
+    "price": 20,
+    "desc": "Hot Indian masala chai."
+  },
+  {
+    "id": "M018",
+    "name": "Lemon Soda",
+    "type": "veg",
+    "price": 30,
+    "desc": "Fresh lemon soda with salt and sugar."
+  },
+  {
+    "id": "M019",
+    "name": "Chocolate Shake",
+    "type": "veg",
+    "price": 90,
+    "desc": "Thick chocolate milkshake."
+  },
+  {
+    "id": "M020",
+    "name": "Samosa Plate",
+    "type": "veg",
+    "price": 40,
+    "desc": "Two crispy samosas with chutney."
+  }
+]
